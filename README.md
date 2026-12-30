@@ -17,7 +17,7 @@
 
 </div>
 
-## ⚠️ Run like `./Fabother_World-x-anylinux-x.AppImage --datapath='/path/to/game/assets` ⚠️
+## ⚠️ Run like `./Fabother_World-x-anylinux-x.AppImage --datapath='/path/to/game/assets'` ⚠️
 
 ---
 
